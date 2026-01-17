@@ -6,6 +6,8 @@
   const clearButton = document.getElementById("clear-search");
   const jupyterInput = document.getElementById("jupyter-base");
   const resetJupyterButton = document.getElementById("reset-jupyter");
+  const binderButton = document.getElementById("use-binder");
+  const localButton = document.getElementById("use-local");
   const jupyterRootInput = document.getElementById("jupyter-root");
   const resetJupyterRootButton = document.getElementById("reset-jupyter-root");
   const totalCountEl = document.getElementById("total-count");
@@ -36,13 +38,13 @@
       ? {
           empty: "Aucun cours ne correspond a cette recherche.",
           courseLabel: "cours",
-          openNote: "Ouverture via JupyterLab.",
+          openNote: "S'ouvre via Binder (automatique) ou JupyterLab.",
           labels: { en: "Version Anglaise", fr: "Version Française" },
         }
       : {
           empty: "No course matches your search.",
           courseLabel: "courses",
-          openNote: "Opens in JupyterLab.",
+          openNote: "Opens via Binder (automatic) or JupyterLab.",
           labels: { en: "English Version", fr: "French Version" },
         };
   let allowedSectionIds = null;
@@ -67,7 +69,8 @@
     sensitivity: "base",
   });
 
-  const defaultJupyterBase = "http://localhost:8888";
+  const binderBase = (document.body.dataset.binderBase || "").trim();
+  const defaultJupyterBase = binderBase || "http://localhost:8888";
   const state = {
     query: "",
     enabled: new Set(activeSections.map((section) => section.id)),
@@ -94,9 +97,28 @@
   const buildViewerUrl = (path) =>
     `${viewerFile}?path=${encodeURIComponent(path)}`;
 
+  const isBinderBase = (base) =>
+    Boolean(base && base.includes("mybinder.org"));
+
+  const buildBinderUrl = (base, path) => {
+    try {
+      const url = new URL(base);
+      const current = url.searchParams.get("urlpath") || "lab/tree";
+      const cleaned = current.replace(/\/+$/, "");
+      url.searchParams.set("urlpath", `${cleaned}/${encodePath(path)}`);
+      return url.toString();
+    } catch (error) {
+      const separator = base.includes("?") ? "&" : "?";
+      return `${base}${separator}urlpath=lab/tree/${encodePath(path)}`;
+    }
+  };
+
   const buildJupyterUrl = (base, path) => {
     if (!base) {
       return path;
+    }
+    if (isBinderBase(base)) {
+      return buildBinderUrl(base, path);
     }
     let url;
     try {
@@ -253,7 +275,10 @@
       groupItems.forEach((item) => {
         const isNotebook = item.kind === "ipynb";
         const notebookPath = item.jupyterPath || item.path;
-        const fullNotebookPath = joinPaths(state.jupyterRoot, notebookPath);
+        const usingBinder = isBinderBase(resolveJupyterBase());
+        const fullNotebookPath = usingBinder
+          ? notebookPath
+          : joinPaths(state.jupyterRoot, notebookPath);
         const htmlPath = item.viewerPath || item.path;
         const card = document.createElement("a");
         card.className = "card";
@@ -369,6 +394,39 @@
     if (resetJupyterButton) {
       resetJupyterButton.addEventListener("click", () => {
         state.jupyterBase = defaultJupyterBase;
+        if (jupyterInput) {
+          jupyterInput.value = state.jupyterBase;
+        }
+        try {
+          localStorage.setItem("jupyterBase", state.jupyterBase);
+        } catch (error) {
+          // Ignore storage failures in private mode.
+        }
+        render();
+      });
+    }
+
+    if (binderButton) {
+      binderButton.addEventListener("click", () => {
+        if (!binderBase) {
+          return;
+        }
+        state.jupyterBase = binderBase;
+        if (jupyterInput) {
+          jupyterInput.value = state.jupyterBase;
+        }
+        try {
+          localStorage.setItem("jupyterBase", state.jupyterBase);
+        } catch (error) {
+          // Ignore storage failures in private mode.
+        }
+        render();
+      });
+    }
+
+    if (localButton) {
+      localButton.addEventListener("click", () => {
+        state.jupyterBase = "http://localhost:8888";
         if (jupyterInput) {
           jupyterInput.value = state.jupyterBase;
         }

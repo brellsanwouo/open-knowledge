@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
-  <body data-mode="interactive" data-language="en" data-content-language="en">
+  <body data-mode="interactive" data-language="en" data-content-language="en" data-binder-base="https://mybinder.org/v2/gh/brellsanwouo/open-knowledge/main">
     <div class="page">
       <nav class="top-nav">
         <a class="nav-link" href="index.html">Back</a>
@@ -24,8 +24,8 @@
         </div>
         <h1>Practice learning</h1>
         <p class="lead">
-          Notebooks open in JupyterLab. Make sure a JupyterLab session is running
-          before clicking.
+          Launch notebooks automatically with Binder, or connect to your own
+          JupyterLab if you already have one running.
         </p>
         <div class="stats">
           <div class="stat">
@@ -57,17 +57,18 @@
             <div id="filters"></div>
           </div>
           <label class="jupyter">
-            <span>JupyterLab (for IPYNB)</span>
+            <span>Notebook launcher</span>
             <div class="search-row">
-              <input id="jupyter-base" type="url" placeholder="http://localhost:8888/?token=..." autocomplete="off">
-              <button id="reset-jupyter" type="button">Default</button>
+              <input id="jupyter-base" type="url" placeholder="Binder or Jupyter URL" autocomplete="off">
+              <button id="use-binder" type="button">Use Binder</button>
+              <button id="use-local" type="button">Local Jupyter</button>
             </div>
-            <small class="hint">IPYNB links will use /lab/tree/...</small>
+            <small class="hint">Binder starts a temporary session automatically.</small>
             <div class="search-row">
               <input id="jupyter-root" type="text" placeholder="Jupyter folder (e.g. Documents/.../course-content)" autocomplete="off">
               <button id="reset-jupyter-root" type="button">Clear</button>
             </div>
-            <small class="hint">Useful if JupyterLab runs outside the project folder.</small>
+            <small class="hint">Use this only for local JupyterLab.</small>
           </label>
         </section>
 
@@ -76,7 +77,7 @@
 
       <footer class="footer">
         <p>
-          If JupyterLab runs on another address, set it above.
+          If Binder is slow, wait a few seconds for the session to start.
         </p>
         <p class="copyright">© 2026 Brell SANWOUO. All rights reserved.</p>
       </footer>
