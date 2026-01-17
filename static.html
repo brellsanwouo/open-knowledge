@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brell SANWOUO - Reading</title>
+    <meta name="description" content="Reading-only courses by Brell SANWOUO.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-mode="static" data-language="en">
+    <div class="page">
+      <nav class="top-nav">
+        <a class="nav-link" href="index.html">Back</a>
+        <a class="nav-link" href="interactive.html">Practice mode</a>
+        <a class="nav-link" href="static-fr.html">🇫🇷 Version Française ici.</a>
+      </nav>
+      <header class="hero">
+        <div class="hero-top">
+          <span class="pill">Brell SANWOUO</span>
+          <span class="pill ghost">Reading</span>
+        </div>
+        <h1>Reading-only learning</h1>
+        <p class="lead">
+          Read the courses at your own pace and focus on the essentials.
+        </p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number" id="total-count">0</span>
+            <span class="stat-label">Available courses</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="showing-count">0</span>
+            <span class="stat-label">Shown</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="updated-at">-</span>
+            <span class="stat-label">Last update</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="controls">
+          <label class="search">
+            <span>Quick search</span>
+            <div class="search-row">
+              <input id="search" type="search" placeholder="E.g. pandas, regression, sql" autocomplete="off">
+              <button id="clear-search" type="button">Clear</button>
+            </div>
+          </label>
+          <div class="filters">
+            <span class="filters-label">Filters</span>
+            <div id="filters"></div>
+          </div>
+        </section>
+
+        <div id="sections" class="sections"></div>
+      </main>
+
+      <footer class="footer">
+        <p>
+          The practice version is available in the practice mode.
+        </p>
+        <p class="copyright">© 2026 Brell SANWOUO. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="courses-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

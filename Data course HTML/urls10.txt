@@ -1,0 +1,4 @@
+[iframe src='https://edulearnia.com/jupyter-notebooks/Free Courses/Basic Data Viz/basic-data-visualisation-practices.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Free Courses/Basic Data Viz/movie_metadata.csv' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Free Courses/Basic Numpy and Pandas/Python, Numpy & Pandas.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Free Courses/Intro to Python/intro-to-python.html' ]

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brell SANWOUO - Interactif</title>
+    <meta name="description" content="Catalogue des notebooks de Brell SANWOUO.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-mode="interactive" data-language="fr" data-content-language="fr">
+    <div class="page">
+      <nav class="top-nav">
+        <a class="nav-link" href="index-fr.html">Retour</a>
+        <a class="nav-link" href="static-fr.html">Mode lecture</a>
+      </nav>
+      <header class="hero">
+        <div class="hero-top">
+          <span class="pill">Brell SANWOUO</span>
+          <span class="pill ghost">Interactif</span>
+          <a id="language-toggle" class="pill pill-link" href="interactive.html" target="_self">🇬🇧 Version Anglaise ici.</a>
+        </div>
+        <h1>Apprentissage interactif</h1>
+        <p class="lead">
+          Les notebooks s'ouvrent dans JupyterLab. Assurez-vous qu'une session
+          JupyterLab est lancee avant de cliquer.
+        </p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number" id="total-count">0</span>
+            <span class="stat-label">Cours disponibles</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="showing-count">0</span>
+            <span class="stat-label">Affiches</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="updated-at">-</span>
+            <span class="stat-label">Derniere mise a jour</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="controls">
+          <label class="search">
+            <span>Recherche rapide</span>
+            <div class="search-row">
+              <input id="search" type="search" placeholder="Ex: pandas, regression, sql" autocomplete="off">
+              <button id="clear-search" type="button">Effacer</button>
+            </div>
+          </label>
+          <div class="filters">
+            <span class="filters-label">Filtres</span>
+            <div id="filters"></div>
+          </div>
+          <label class="jupyter">
+            <span>JupyterLab (pour IPYNB)</span>
+            <div class="search-row">
+              <input id="jupyter-base" type="url" placeholder="http://localhost:8888/?token=..." autocomplete="off">
+              <button id="reset-jupyter" type="button">Par defaut</button>
+            </div>
+            <small class="hint">Les liens IPYNB utiliseront /lab/tree/...</small>
+            <div class="search-row">
+              <input id="jupyter-root" type="text" placeholder="Dossier Jupyter (ex: Documents/.../contenu-cours)" autocomplete="off">
+              <button id="reset-jupyter-root" type="button">Effacer</button>
+            </div>
+            <small class="hint">Utile si JupyterLab est lance ailleurs que le dossier du projet.</small>
+          </label>
+        </section>
+
+        <div id="sections" class="sections"></div>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Si JupyterLab tourne sur une autre adresse, mettez-la ci-dessus.
+        </p>
+        <p class="copyright">© 2026 Brell SANWOUO. Tous droits reserves.</p>
+      </footer>
+    </div>
+
+    <script src="courses-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

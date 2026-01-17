@@ -1,0 +1,122 @@
+
+ Data science
+
+**** data ** **
+
+ Data viz
+C:/Users/Brell/Documents/Learnix content\Data viz\data-visualization-beginer-tutorial (1).ipynb : https://www.kaggle.com/datasets/unsdsn/world-happiness
+C:/Users/Brell/Documents/Learnix content\Data viz\data-visualization-beginer-tutorial.ipynb : https://www.kaggle.com/datasets/unsdsn/world-happiness
+C:/Users/Brell/Documents/Learnix content\Data viz\data-visualization-tutorial-matplotlib.ipynb : **********************
+C:/Users/Brell/Documents/Learnix content\Data viz\data-visualization-with-pandas.ipynb : ***********************
+C:/Users/Brell/Documents/Learnix content\Data viz\plotly-tutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/mylesoneill/world-university-rankings
+C:/Users/Brell/Documents/Learnix content\Data viz\rare-visualization-tools. : https://www.kaggle.com/datasets/uciml/iris
+C:/Users/Brell/Documents/Learnix content\Data viz\seaborn-tutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/kwullum/fatal-police-shootings-in-the-us
+C:/Users/Brell/Documents/Learnix content\Data viz\visualization-bokeh-tutorial-part-1.ipynb : https://www.kaggle.com/datasets/gregorut/videogamesales
+
+ Data with python
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-1-getting-started.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-10-reading-and-writing-data.ipynb : https://www.kaggle.com/datasets/hamelg/draft2015, https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-11-control-flow.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-12-functions.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-13-list-comprehensions.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-14-data-exploration-and-cleaning.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-15-working-with-text-data.ipynb : https://www.kaggle.com/datasets/kaggle/reddit-comments-may-2015 (Link) , https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-16-preparing-numeric-data.ipynb : https://www.kaggle.com/datasets/ruiromanini/mtcars, https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-17-dealing-with-dates.ipynb : https://www.kaggle.com/datasets/hamelg/lesson-16-dates , https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-18-merging-data.ipynb : **********
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-19-frequency-tables.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-2-python-arithmetic.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-20-plotting-with-pandas. : https://www.kaggle.com/datasets/shivam2503/diamonds , https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-21-descriptive-statistics.ipynb : https://www.kaggle.com/datasets/lavanya321/mtcars , https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-22-probability-distributions.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-23-confidence-intervals.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-24-hypothesis-testing.ipynb : ************************
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-25-chi-squared-tests.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-26-anova.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-27-linear-regression.ipynb : https://www.kaggle.com/datasets/lavanya321/mtcars , 
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-28-logistic-regression.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-29-decision-trees.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-3-basic-data-types.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-30-random-forests.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-4-variables.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-5-lists.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-6-tuples-and-strings.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-7-dictionaries-and-sets.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-8-numpy-arrays.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with python\python-for-data-9-pandas-dataframes.ipynb : https://www.kaggle.com/competitions/titanic
+
+ Data with R
+
+** Basic Statistics **
+C:/Users/Brell/Documents/Learnix content\Data with R\Basic Statistics\intro-to-r-part-21-descriptive-statistics.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Basic Statistics\intro-to-r-part-22-probability-distributions.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Basic Statistics\intro-to-r-part-23-confidence-intervals.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Data Exploration and Cleaning **
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-13-exploring-and-preparing-data.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-14-working-with-character-strings.ipynb : https://www.kaggle.com/datasets/kaggle/reddit-comments-may-2015 (Link), https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-15-preparing-numeric-data.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-16-dealing-with-dates.ipynb : https://www.kaggle.com/datasets/hamelg/lesson-16-dates , https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-17-merging-data.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Exploration and Cleaning\intro-to-r-part-18-frequency-tables.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Data Structures **
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-10-reading-and-writing-data.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-4-variables.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-5-vectors.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-6-matrices.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-7-lists.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-8-data-frames.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Data Structures\intro-to-r-part-9-factors.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Getting Started **
+C:/Users/Brell/Documents/Learnix content\Data with R\Getting Started\intro-to-r-part-1-getting-started.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Getting Started\intro-to-r-part-2-r-arithmetic.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Getting Started\intro-to-r-part-3-atomic-data-types.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Inferential Statistics **
+C:/Users/Brell/Documents/Learnix content\Data with R\Inferential Statistics\intro-to-r-part-24-hypothesis-testing.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Inferential Statistics\intro-to-r-part-25-chi-squared-tests.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Inferential Statistics\intro-to-r-part-26-anova.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\intro-to-r-index.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Plotting **
+C:/Users/Brell/Documents/Learnix content\Data with R\Plotting\intro-to-r-part-19-base-r-plotting.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Plotting\intro-to-r-part-20-plotting-with-ggplot2.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Predictive Modeling **
+C:/Users/Brell/Documents/Learnix content\Data with R\Predictive Modeling\intro-to-r-part-27-linear-regression.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Predictive Modeling\intro-to-r-part-28-logistic-regression.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Predictive Modeling\intro-to-r-part-29-decision-trees.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Predictive Modeling\intro-to-r-part-30-random-forests.ipynb : https://www.kaggle.com/competitions/titanic
+
+** Programming Constructs **
+C:/Users/Brell/Documents/Learnix content\Data with R\Programming Constructs\intro-to-r-part-11-control-flow.ipynb : https://www.kaggle.com/competitions/titanic
+C:/Users/Brell/Documents/Learnix content\Data with R\Programming Constructs\intro-to-r-part-12-functions.ipynb : https://www.kaggle.com/competitions/titanic
+ Machine Learning
+C:/Users/Brell/Documents/Learnix content\Machine Learning\machine-learning-tutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/uciml/biomechanical-features-of-orthopedic-patients 
+
+ Nouveau dossier
+
+ others
+C:/Users/Brell/Documents/Learnix content\others\data-sciencetutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/uciml/biomechanical-features-of-orthopedic-patients
+C:/Users/Brell/Documents/Learnix content\others\numpy-tutorial-for-beginners-data-science.ipynb : ************
+C:/Users/Brell/Documents/Learnix content\others\numpy-tutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud (Link)
+C:/Users/Brell/Documents/Learnix content\others\statistical-learning-tutorial-for-beginners.ipynb : https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
+C:/Users/Brell/Documents/Learnix content\others\time-series-prediction-tutorial-with-eda.ipynb : https://www.kaggle.com/datasets/usaf/world-war-ii , https://www.kaggle.com/datasets/smid80/weatherww2
+C:/Users/Brell/Documents/Learnix content\others\tuto-1-prise-en-main-de-jupyter : *********************
+
+
+ Database
+C:\Users\Brell\Documents\Learnix content\Courses\Databases\data-analysis-using-sql.ipynb : https://www.kaggle.com/datasets/hugomathien/soccer (link)
+
+
+**** data course ****
+
+ Data visualization 
+C:\Users\Brell\Documents\Learnix content\Data course\Data Visualiation\Overview of Data Visualization.ipynb : https://www.kaggle.com/datasets/unsdsn/world-happiness
+C:\Users\Brell\Documents\Learnix content\Data course\Data Visualiation\Data visualization with Matplotlib.ipynb : C:\Users\Brell\Documents\Learnix content\Courses\datas\HRDataset_v14.csv
+C:\Users\Brell\Documents\Learnix content\Data course\Data Visualiation\Data visualization with Plotly.ipynb : C:\Users\Brell\Documents\Learnix content\Courses\datas\HRDataset_v14.csv, C:\Users\Brell\Documents\Learnix content\Courses\datas\Deutschland_Cities.csv
+C:\Users\Brell\Documents\Learnix content\Data course\Data Visualiation\Data visualization with Seaborn.ipynb : C:\Users\Brell\Documents\Learnix content\Courses\datas\HRDataset_v14.csv
+
+

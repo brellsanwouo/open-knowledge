@@ -1,0 +1,5 @@
+Time Series 1 - Introduction to ForeCasting : https://www.kaggle.com/competitions/acea-water-prediction
+
+Time Series 2 - Interpretiong ACF and PACF :  https://www.kaggle.com/competitions/g-research-crypto-forecasting
+
+Time Series 3 - Tips Tricks for Training LSTM : 

@@ -1,0 +1,39 @@
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 1 -- Data Exploration and Cleaning.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 2 -- Working With Text Data.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 3 -- Preparing Numeric Data.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 4 -- Dealing With Dates.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 5 -- Merging Data.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Pandas/Advanced Pandas 6 -- Frequency Tables.html' ]
+
+
+
+
+
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Python/Advanced Python 1 -- Control Flow.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Python/Advanced Python 2 -- Functions.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Advanced Python/Advanced Python 3 -- List Comprehensions.html' ]
+
+
+
+
+
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Getting started/Getting started 1 -- Introduction.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Getting started/Getting Started 2 -- Python arithmetic.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Getting started/Getting Started 3 -- Basic data types.html' ]
+
+
+
+
+
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Numpy & Pandas/Numpy & Pandas 1 -- Numpy Arrays.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Numpy & Pandas/Numpy & Pandas 2 -- Pandas DataFrames.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Numpy & Pandas/Numpy & Pandas 3 -- Reading and Writting Data.html' ]
+
+
+
+
+
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Python data structures/Python data structure 1 -- Variable.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Python data structures/Python data structure 2 -- List.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Python data structures/Python data structure 3 -- Tuples and Strings.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Python Data Expert/Python data structures/Python data structure 4 -- Dictionaries and Sets.html' ]

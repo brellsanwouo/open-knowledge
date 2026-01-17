@@ -1,0 +1,9 @@
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Advanced Statistics/Advanced Statistics 1 -- Hypothesis Testing.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Advanced Statistics/Advanced Statistics 2 -- Chi-Squared Test.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Advanced Statistics/Advanced Statistics 3 -- Anova.html' ]
+
+
+
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Basics of Statistics/Basic of Statistics 1 -- Descriptive Statistics.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Basics of Statistics/Basic of Statistics 2 -- Probability Distributions.html' ]
+[iframe src='https://edulearnia.com/jupyter-notebooks/Statistics with python/Basics of Statistics/Basic of Statistics 3 -- Confidence Intervals.html' ]

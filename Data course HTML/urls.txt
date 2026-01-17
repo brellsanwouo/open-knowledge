@@ -1,0 +1,19 @@
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 1 -- Data Exploration and Cleaning.html
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 2 -- Working With Text Data.html
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 3 -- Preparing Numeric Data.html
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 4 -- Dealing With Dates.html
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 5 -- Merging Data.html
+https://edulearnia.com/Python Data Expert/Advanced Pandas/Advanced Pandas 6 -- Frequency Tables.html
+https://edulearnia.com/Python Data Expert/Advanced Python/Advanced Python 1 -- Control Flow.html
+https://edulearnia.com/Python Data Expert/Advanced Python/Advanced Python 2 -- Functions.html
+https://edulearnia.com/Python Data Expert/Advanced Python/Advanced Python 3 -- List Comprehensions.html
+https://edulearnia.com/Python Data Expert/Getting started/Getting started 1 -- Introduction.html
+https://edulearnia.com/Python Data Expert/Getting started/Getting Started 2 -- Python arithmetic.html
+https://edulearnia.com/Python Data Expert/Getting started/Getting Started 3 -- Basic data types.html
+https://edulearnia.com/Python Data Expert/Numpy & Pandas/Numpy & Pandas 1 -- Numpy Arrays.html
+https://edulearnia.com/Python Data Expert/Numpy & Pandas/Numpy & Pandas 2 -- Pandas DataFrames.html
+https://edulearnia.com/Python Data Expert/Numpy & Pandas/Numpy & Pandas 3 -- Reading and Writting Data.html
+https://edulearnia.com/Python Data Expert/Python data structures/Python data structure 1 -- Variable.html
+https://edulearnia.com/Python Data Expert/Python data structures/Python data structure 2 -- List.html
+https://edulearnia.com/Python Data Expert/Python data structures/Python data structure 3 -- Tuples and Strings.html
+https://edulearnia.com/Python Data Expert/Python data structures/Python data structure 4 -- Dictionaries and Sets.html

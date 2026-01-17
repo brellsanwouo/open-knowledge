@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brell SANWOUO - Lecture</title>
+    <meta name="description" content="Lecture des articles HTML.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="viewer.css">
+  </head>
+  <body>
+    <div class="viewer-shell">
+      <header class="viewer-bar">
+        <a class="viewer-back" href="static-fr.html">Retour</a>
+        <div class="viewer-title" id="viewer-title">Lecture</div>
+      </header>
+      <iframe id="viewer-frame" title="Lecture" loading="lazy"></iframe>
+      <div id="viewer-empty" class="viewer-empty" hidden>
+        Aucun article selectionne.
+      </div>
+    </div>
+    <script src="viewer.js"></script>
+  </body>
+</html>

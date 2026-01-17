@@ -1,0 +1,79 @@
+:root {
+  --bg: #f6efe6;
+  --ink: #1b1a17;
+  --muted: #6f6256;
+  --stroke: #e2d6c9;
+  --card: #ffffff;
+  --shadow: 0 18px 40px rgba(27, 26, 23, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+.viewer-shell {
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.viewer-back {
+  text-decoration: none;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--stroke);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.viewer-title {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+#viewer-frame {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex: 1 1 auto;
+  min-height: 70vh;
+  border: none;
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.viewer-empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 24px;
+  border: 1px dashed var(--stroke);
+  border-radius: 16px;
+  background: #fff;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  #viewer-frame {
+    max-width: 100%;
+  }
+}
