@@ -1,26 +1,48 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Brell SANWOUO - Reading</title>
-    <meta name="description" content="Reading HTML articles.">
+    <meta name="theme-color" content="#101b35">
+    <title>Lecture — Learnix</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="viewer.css">
   </head>
   <body>
-    <div class="viewer-shell">
-      <header class="viewer-bar">
-        <a class="viewer-back" href="static.html">Back</a>
-        <div class="viewer-title" id="viewer-title">Reading</div>
-      </header>
-      <iframe id="viewer-frame" title="Reading" loading="lazy"></iframe>
-      <div id="viewer-empty" class="viewer-empty" hidden>
-        No article selected.
+    <header class="reader-header">
+      <a class="reader-brand" id="back-home" href="index.html?view=catalog&amp;lang=fr">
+        <span class="reader-logo" aria-hidden="true"><i></i><i></i><i></i></span><strong>Learnix</strong>
+      </a>
+      <div class="reader-title"><small id="reader-category">Cours</small><strong id="viewer-title">Lecture</strong></div>
+      <div class="reader-actions">
+        <a id="open-source" href="#" target="_blank" rel="noopener"><span id="open-label">Plein écran</span> ↗</a>
+        <button id="toggle-sidebar" type="button" aria-expanded="true" aria-controls="lesson-panel">☰ <span id="contents-label">Parcours</span></button>
       </div>
-    </div>
+    </header>
+    <main class="reader-shell">
+      <aside class="lesson-panel" id="lesson-panel">
+        <div class="panel-heading"><a id="catalog-link" href="index.html?view=catalog&amp;lang=fr">← <span id="catalog-label">Catalogue</span></a><span id="lesson-position">Leçon</span></div>
+        <div class="lesson-summary">
+          <span class="lesson-badge" id="lesson-badge">PY</span>
+          <h1 id="lesson-heading">Lecture</h1>
+          <p id="lesson-description">Cours Learnix</p>
+        </div>
+        <button class="complete-lesson" id="complete-lesson" type="button"><span>✓</span><strong id="complete-label">Marquer comme terminée</strong></button>
+        <div class="path-progress"><div><span id="progress-label">Progression du parcours</span><strong id="path-progress-value">0%</strong></div><span class="progress-track"><i id="path-progress-bar"></i></span></div>
+        <nav class="lesson-navigation" aria-label="Navigation entre les leçons">
+          <a id="previous-lesson" href="#"><span>←</span><small id="previous-label">Précédent</small><strong></strong></a>
+          <a id="next-lesson" href="#"><small id="next-label">Suivant</small><strong></strong><span>→</span></a>
+        </nav>
+      </aside>
+      <section class="frame-area">
+        <iframe id="viewer-frame" title="Cours Learnix"></iframe>
+        <div id="viewer-empty" class="viewer-empty" hidden><span>!</span><h2 id="empty-title">Cours introuvable</h2><p id="empty-text">Revenez au catalogue pour sélectionner une ressource.</p><a id="empty-link" href="index.html?view=catalog&amp;lang=fr">Retour au catalogue</a></div>
+      </section>
+    </main>
+    <script src="courses-data.js"></script>
     <script src="viewer.js"></script>
   </body>
 </html>
