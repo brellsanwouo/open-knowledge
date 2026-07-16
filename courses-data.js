@@ -1,5 +1,5 @@
 window.COURSE_DATA = {
-  "generatedAt": "2026-01-17",
+  "generatedAt": "2026-07-16",
   "sections": [
     {
       "id": "html-en",

@@ -1,58 +1,54 @@
-# Site Brell SANWOUO
+# Learnix
 
-Site statique pour presenter les cours de Brell SANWOUO avec deux modes:
+Learnix est une plateforme e-learning statique et bilingue consacrée à Python,
+la data science, aux statistiques, au machine learning et aux bases de données.
 
-- `index.html`: page d'entree pour choisir le mode.
-- `static.html`: apprentissage statique (cours HTML uniquement).
-- `interactive.html`: apprentissage interactif (notebooks IPYNB via JupyterLab).
-- `courses-data.js`: liste generee des cours.
+Le site est conçu pour fonctionner directement sur GitHub Pages, sans serveur
+d'application et sans étape de compilation.
 
-## Lancer en local
+## Fonctionnalités
 
-Depuis le dossier `open-knowledge` (racine du projet):
+- catalogue de cours avec recherche et filtres ;
+- cinq parcours d'apprentissage thématiques ;
+- cours HTML intégrés dans un lecteur dédié ;
+- notebooks pratiques ouverts avec Binder ;
+- interface française et anglaise ;
+- progression enregistrée localement dans le navigateur ;
+- affichage responsive pour ordinateur, tablette et mobile.
 
-```bash
-python -m http.server
-```
+## Lancer le site localement
 
-Puis ouvrez `http://localhost:8000/`.
-
-## JupyterLab (mode interactif)
-
-Le mode interactif fonctionne automatiquement avec Binder (aucune
-installation locale requise). Vous pouvez aussi utiliser votre propre
-JupyterLab si vous le souhaitez.
-
-Lien Binder par defaut:
-`https://mybinder.org/v2/gh/brellsanwouo/open-knowledge/main`
-
-Pour utiliser JupyterLab local, lancez-le puis renseignez l'URL dans l'interface.
-Si JupyterLab est lance ailleurs, renseignez le champ "Dossier Jupyter"
-avec le chemin relatif depuis la racine Jupyter.
-
-Si le navigateur affiche "localhost a refuse la connexion", cela signifie
-que JupyterLab n'est pas lance sur cette adresse. Exemple de lancement:
+Depuis la racine du projet :
 
 ```bash
-jupyter lab --no-browser --port=8888
+python -m http.server 8000
 ```
 
-Puis copiez l'URL complete (avec le token) dans le champ JupyterLab.
+Ouvrez ensuite `http://localhost:8000`.
 
-Note: GitHub Pages est statique. Binder fournit des sessions temporaires
-automatiques, sinon il faut lancer JupyterLab manuellement et utiliser l'URL.
+## Ajouter ou mettre à jour des cours
 
-## Mettre a jour la liste des cours
+Les ressources sont réparties dans les dossiers suivants :
+
+- `Data course HTML` : versions HTML consultables dans le lecteur ;
+- `Data course` : notebooks anglais ;
+- `Data course Fr` : notebooks français.
+
+Après une modification, reconstruisez l'index du catalogue :
 
 ```bash
 python generate_courses_data.py
 ```
 
-## Arborescence attendue
+Le script met automatiquement à jour `courses-data.js`.
 
-Le script suppose que les dossiers suivants sont au meme niveau que
-`index.html`:
+## Publier sur GitHub Pages
 
-- `Data course HTML`
-- `Data course`
-- `Data course Fr`
+1. Poussez le dépôt sur GitHub.
+2. Ouvrez **Settings → Pages** dans le dépôt.
+3. Dans **Build and deployment**, choisissez **Deploy from a branch**.
+4. Sélectionnez la branche `main` et le dossier `/ (root)`.
+5. Enregistrez. Le site sera disponible à l'adresse indiquée par GitHub.
+
+Tous les liens utilisent des chemins relatifs afin de fonctionner aussi bien sur
+un domaine utilisateur que dans un sous-dossier GitHub Pages.
